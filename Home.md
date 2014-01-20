@@ -1,0 +1,1 @@
+Welcome to the multibit-hd wiki!
