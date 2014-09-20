@@ -1,5 +1,3 @@
-### Architecture
-
 MultiBit HD is designed in a series of well defined layers following the n-tier architecture pattern (view, services, persistence). These are arranged as a Maven reactor with the following modules:
 
 * `core` - containing all services and access to the Bitcoin network
