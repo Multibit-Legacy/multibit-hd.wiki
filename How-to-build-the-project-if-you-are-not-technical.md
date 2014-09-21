@@ -1,4 +1,4 @@
-This article is aimed at people without Java development experience who would like to build MultiBit HD so that they can see the very latest code changes taking place. Typically these are beta testers, localisers or developers who primarily code in a different language and just need a step by step guide to get something up and running.
+This article is aimed at people without Java development experience who would like to build MultiBit HD so that they can see the very latest code changes taking place. Typically these are beta testers, localisers or developers who primarily code in a different language and just need a step by step guide to get something up and running. 
 
 ### Step 1 - Creating a working environment (Java, Maven, Git)
 
