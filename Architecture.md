@@ -45,7 +45,7 @@ The standard Model View Controller (MVC) model is used to describe the main scre
 
 All Swing layouts are handled by the [MiG Layout](http://www.miglayout.com/) library which offers a comprehensive solution to the problem of intuitive presentation of components in a flexible manner.
 
-MultiBit HD uses Font Awesome for common iconography. These are applied to Swing components using the Decorator pattern using `AwesomeDecorator`.
+MultiBit HD uses [Font Awesome](http://fortawesome.github.io/Font-Awesome/) for common iconography. These are applied to Swing components using the Decorator pattern using `AwesomeDecorator`.
 
 In order to provide regression testing we use the [FEST test library](http://docs.codehaus.org/display/FEST/Swing+Module+Documentation). This allows the entire MultiBit HD user interface to be tested automatically in a variety of languages and under different conditions. It is arranged as "requirements" and "use cases" so that user interface code can be re-used in different ways as part of larger requirements.
 
