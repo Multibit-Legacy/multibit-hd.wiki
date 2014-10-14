@@ -72,13 +72,12 @@ Release branches are created from the `develop` branch. For example, say version
 
     $ git checkout -b release-1.2.0 develop
     Switched to a new branch "release-1.2.0"
-    $ ./bump-version.sh 1.2.0
-    Files modified successfully, version bumped to 1.2.0.
+    $ mvn versions:set -DnewVersion=1.2.0
     $ git commit -a -m "Bumped version number to 1.2.0"
     [release-1.2 74d9424] Bumped version number to 1.2.0
     1 files changed, 1 insertions(+), 1 deletions(-)
 
-After creating a new branch and switching to it, we bump the version number. Here, `bump-version.sh` is a fictional shell script that changes some files in the working copy to reflect the new version. Typically, this would be part of a Maven-controlled release process but that may be managed in turn by a script.
+After creating a new branch and switching to it, we bump the version number. The above example shows how Maven would perform this operation. 
 
 This new branch may exist "in limbo" for a while, until the decision to roll it out is made. During that time, bug fixes may be applied in this branch (rather than on the `develop` branch which could by now be completely incompatible). Adding large new features here is *strictly prohibited*. They must be merged into `develop`, and therefore, wait for the next big release.
 
@@ -128,13 +127,12 @@ Hotfix branches are created from the `master` branch. For example, say version 1
 
     $ git checkout -b hotfix-1.2.1 master
     Switched to a new branch "hotfix-1.2.1"
-    $ ./bump-version.sh 1.2.1
-    Files modified successfully, version bumped to 1.2.1.
+    $ mvn versions:set -DnewVersion=1.2.1
     $ git commit -a -m "Bumped version number to 1.2.1"
     [hotfix-1.2.1 41e61bb] Bumped version number to 1.2.1
     1 files changed, 1 insertions(+), 1 deletions(-)
 
-**Important:** Don&#8217;t forget to bump the version number after branching off!
+**Important:** Don't forget to bump the version number after branching off!
 
 Then, fix the bug and commit the fix in one or more separate commits.
 
