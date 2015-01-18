@@ -1,5 +1,3 @@
-## Building with Intellij
-
 This article assumes that you have no prior Java experience but want a working development environment based on the Intellij IDE. 
 
 ### Step 1 - Creating a working environment (Java, Maven, Git)
