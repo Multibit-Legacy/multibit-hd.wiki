@@ -38,7 +38,7 @@ You should get a report that looks a bit like this:
 git version 1.8.5.2 (Apple Git-48)
 ```
 
-### Step 3 - Clone the project
+### Step 4 - Clone the project
 
 Most open source projects in GitHub provide a README.md file that offers build instructions aimed at developers familiar with the underlying technologies. This section will take you through this process with more detail.
 
@@ -57,7 +57,7 @@ git reset --hard HEAD
 ```
 The above command will wipe out all your local changes and take you back to the last update (pull) you made which should always be a good build.
 
-### Step 4 - Build and run the latest code in Docker
+### Step 5 - Build and run the latest code in Docker
 
 Each time you want to run the code from now on, type the following in the MultiBit HD project directory (where you cloned it):
 ```
