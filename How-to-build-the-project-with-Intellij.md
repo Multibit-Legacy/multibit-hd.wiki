@@ -76,7 +76,7 @@ After completion you should see a large "build successful" report. If not you ca
 
 Now that you've got Git and Maven working you can choose an IDE. Personally, [I love Intellij](http://programmers.stackexchange.com/questions/21987/how-are-intellij-and-eclipse-different) and I would strongly urge you to [get the community edition](http://www.jetbrains.com/idea/free_java_ide.html). 
 
-During installation you'll be asked to install a zillion plugins, make sure you include Git and Maven and anything that you recognise. You can always enable/disable these later so just blindly accepting defaults will be fine but might slow down the IDE startup.
+During installation you'll be asked to install a zillion plugins, make sure you include Git, Maven, JUnit and anything that you recognise. You can always enable/disable these later so just blindly accepting defaults will be fine but might slow down the IDE startup.
 
 After installing fire it up and do the following:
 
