@@ -1,3 +1,9 @@
+## Installation
+
+* Install the Windows installer - [multibit-windows-x64-0.5.1.exe
+](https://linkify.me/3y5Jsh4)
+
+
 ### What is MultiBit HD?
 
 A desktop Hierarchical Deterministic Wallet (HDW) for Bitcoin using the Simplified Payment Verification (SPV) mode to provide very fast block chain synchronization.
